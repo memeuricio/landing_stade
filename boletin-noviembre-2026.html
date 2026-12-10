@@ -88,10 +88,14 @@
     .halloween-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: start; }
     .halloween-grid img { width: 100%; border-radius: 12px; display: block; }
     .halloween-grid p { font-size: 14px; color: rgba(255,255,255,.6); line-height: 1.85; margin-bottom: 12px; }
+    .escuela-nat-grid { display: grid; grid-template-columns: 1fr 300px; gap: 36px; align-items: center; }
+    .escuela-nat-grid img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 12px; display: block; }
     @media (max-width: 900px) {
       .funcional-block, .halloween-grid, .lizana-grid { grid-template-columns: 1fr; gap: 28px; }
       .lizana-grid img { max-width: 360px; }
       .laver-stats { grid-template-columns: 1fr 1fr; }
+      .escuela-nat-grid { grid-template-columns: 1fr !important; }
+      .escuela-nat-grid img { aspect-ratio: 4/3 !important; object-position: center 30%; }
     }
     @media (max-width: 600px) {
       #social .tenis-internacional > div[style*="repeat(4"] { grid-template-columns: 1fr 1fr !important; }
@@ -490,7 +494,7 @@
         <p>Asimismo, tuvimos el privilegio de compartir con grandes figuras del tenis chileno como Hans Gildemeister, Patricio Cornejo, Jaime Fillol y Jaime Pinto, referentes de nuestra historia deportiva y de la Copa Davis, a quienes pudimos rendir un merecido homenaje, no solo por sus destacadas trayectorias, sino también por el vínculo que los une a la familia Stade.</p>
         <p>Ver cómo nuestro club crece y se consolida tanto en el ámbito deportivo como en el social, asumiendo la organización de encuentros interclubes, interregionales e internacionales, es motivo de orgullo. Cada uno de estos desafíos da cuenta de nuestra capacidad de trabajar con compromiso, responsabilidad y profesionalismo, pero también con la calidez y el cariño con que recibimos a quienes nos visitan.</p>
         <p>Nada de esto sería posible sin el trabajo de las personas que, muchas veces desde un segundo plano, hacen que nuestro club funcione día a día. Quiero expresar mi especial agradecimiento a cada uno de nuestros trabajadores y al equipo de administración, cuya dedicación nos permite disfrutar de nuestras instalaciones y de las distintas actividades que el Stade nos ofrece.</p>
-        <p>También quiero reconocer a mis compañeros del Directorio, quienes, desde su labor como dirigentes sociales, destinan tiempo, esfuerzo y dedicación al desarrollo de nuestra institución. En especial, a nuestro presidente, Rodrigo Elzo, por la confianza que ha depositado en mí para asumir la responsabilidad de la Secretaría General, y a nuestro nuevo gerente general, Tom Stark, quien asumió un rol de gran responsabilidad y lleno de desafíos, a las puertas de un torneo de la envergadura del MT 1000.</p>
+        <p>También quiero reconocer a mis compañeros del Directorio, quienes, desde su labor como dirigentes sociales, destinan tiempo, esfuerzo y dedicación al desarrollo de nuestra institución. En especial, a nuestro presidente, Rodrigo Elzo, por la confianza que ha depositado en mí para asumir la responsabilidad de la Secretaría General, y a nuestro gerente general, Tom Stark, quien asumió un rol de gran responsabilidad y lleno de desafíos, a las puertas de un torneo de la envergadura del MT 1000.</p>
         <p>El Stade Français se construye entre todos. Cada socio, deportista, trabajador y dirigente aporta, desde su propio espacio, a la historia de una institución que se acerca a sus cien años de vida.</p>
         <div class="editorial-quote"><p>Sigamos creciendo sin perder aquello que nos distingue: la camaradería, la amistad, el respeto, la hospitalidad y el orgullo de pertenecer a esta gran comunidad. Porque no es necesario compartir una misma disciplina deportiva para compartir un mismo sentimiento de pertenencia.</p></div>
         <div class="editorial-firma">
@@ -763,11 +767,16 @@
     </div>
 
     <div class="tenis-internacional reveal" style="margin-bottom:0;">
+      <div class="escuela-nat-grid">
+      <div>
       <span class="section-tag tag-azul">Verano 2027</span>
       <h3>¡El verano se vive en el agua! Llega la Escuela Intensiva de Natación 2027</h3>
       <p>Este verano, los niños y niñas de 6 a 12 años podrán disfrutar y aprender en la Escuela Intensiva de Natación del Stade Français. Una excelente oportunidad para desarrollar sus habilidades acuáticas, ganar confianza y disfrutar de la piscina durante las vacaciones.</p>
       <p>El programa contempla clases de lunes a viernes, con una hora de duración y distintos horarios disponibles durante la mañana y la tarde. Se realizarán cinco períodos entre diciembre y febrero, con fechas y valores diferenciados según cada ciclo. Las evaluaciones se llevarán a cabo el primer lunes de clases.</p>
       <p><strong style="color:var(--azul);">¡Ya están abiertas las inscripciones!</strong> Para más información y consultas, escribir a <a href="mailto:informaciones@stadefrancais.cl" style="color:var(--azul);font-weight:800;">informaciones@stadefrancais.cl</a> o comunicarse con Atención al Cliente al <a href="tel:+56990210287" style="color:var(--azul);font-weight:800;">+56 9 9021 0287</a>.</p>
+      </div>
+      <img src="assets/images/instalaciones/jugador-natacion.jpg" alt="Nadador del Stade Français en la piscina del club" />
+      </div>
     </div>
 
     <div class="tenis-internacional reveal" style="margin:48px 0 0;">
