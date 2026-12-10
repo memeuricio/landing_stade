@@ -883,14 +883,29 @@ function showTab(id, btn) {
   var c = document.getElementById('nieve'), x = c.getContext('2d'), W, H, copos = [];
   function size(){ W = c.width = innerWidth; H = c.height = innerHeight; }
   size(); addEventListener('resize', size);
-  var n = innerWidth < 600 ? 35 : 70;
-  for (var i = 0; i < n; i++) copos.push({ x: Math.random()*W, y: Math.random()*H, r: Math.random()*2.6+1, v: Math.random()*.8+.4, d: Math.random()*Math.PI*2 });
+  var n = innerWidth < 600 ? 18 : 38;
+  for (var i = 0; i < n; i++) {
+    var copo = Math.random() < .4;
+    copos.push({ x: Math.random()*W, y: Math.random()*H, r: copo ? Math.random()*3+3.5 : Math.random()*2+1, v: Math.random()*.8+.4, d: Math.random()*Math.PI*2, copo: copo, a: Math.random()*Math.PI, va: (Math.random()-.5)*.02 });
+  }
+  // Copo de seis brazos con ramitas
+  function dibujarCopo(p){
+    x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.beginPath();
+    for (var k = 0; k < 6; k++) {
+      x.moveTo(0, 0); x.lineTo(0, -p.r);
+      x.moveTo(0, -p.r*.55); x.lineTo(-p.r*.28, -p.r*.8);
+      x.moveTo(0, -p.r*.55); x.lineTo(p.r*.28, -p.r*.8);
+      x.rotate(Math.PI/3);
+    }
+    x.stroke(); x.restore();
+  }
   (function loop(){
-    x.clearRect(0,0,W,H); x.fillStyle = 'rgba(255,255,255,.85)'; x.shadowColor = 'rgba(41,40,92,.35)'; x.shadowBlur = 3;
+    x.clearRect(0,0,W,H); x.fillStyle = 'rgba(255,255,255,.55)'; x.strokeStyle = 'rgba(255,255,255,.55)'; x.lineWidth = 1; x.lineCap = 'round'; x.shadowColor = 'rgba(41,40,92,.25)'; x.shadowBlur = 2;
     copos.forEach(function(p){
-      p.d += .01; p.y += p.v; p.x += Math.sin(p.d)*.5;
-      if (p.y > H + 5) { p.y = -5; p.x = Math.random()*W; }
-      x.beginPath(); x.arc(p.x, p.y, p.r, 0, Math.PI*2); x.fill();
+      p.d += .01; p.y += p.v; p.x += Math.sin(p.d)*.5; p.a += p.va;
+      if (p.y > H + 12) { p.y = -12; p.x = Math.random()*W; }
+      if (p.copo) dibujarCopo(p);
+      else { x.beginPath(); x.arc(p.x, p.y, p.r, 0, Math.PI*2); x.fill(); }
     });
     requestAnimationFrame(loop);
   })();
