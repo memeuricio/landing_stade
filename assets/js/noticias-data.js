@@ -4,7 +4,7 @@ const NOTICIAS_DATA = [
     titulo: "Boletín Noviembre 2026",
     fecha: "2026-11-30",
     categoria: "Club",
-    resumen: "El MT1000 Santiago y el homenaje a las leyendas del tenis chileno, la nueva Escuela de Tenis by Fernando González / Alto Tenis, los Gallos en el Seven ARUSA, la final de Las Galas, el podio en la Copa CDUC y la Copa Chile de natación, pádel, vida social y agenda de diciembre.",
+    resumen: "El MT1000 Santiago y el homenaje a las leyendas del tenis chileno, la nueva Escuela de Tenis Stade Français by Fernando González y Academia Alto Tenis, los Gallos en el Seven ARUSA, la final de Las Galas, el podio en la Copa CDUC y la Copa Chile de natación, pádel, vida social y agenda de diciembre.",
     imagen: "assets/images/noticias/boletin%20noviembre/mt1000-inauguracion-banderas.jpg", // TODO: reemplazar por PORTADA_BOLETIN_NOVIEMBRE cuando esté lista
     url: "boletin-noviembre-2026.html"
   },
