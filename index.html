@@ -155,6 +155,15 @@
       .btn-av, .av-slide .btn-outline { padding: 13px 22px; }
     }
 
+    /* ── AVISO CUOTAS SOCIALES 2027 ── */
+    .aviso-cuotas { background: var(--dorado); color: var(--azul); }
+    .aviso-cuotas .container { display: flex; align-items: center; justify-content: space-between; gap: 20px 40px; padding-top: 24px; padding-bottom: 24px; }
+    .aviso-cuotas h2 { font-size: 22px; font-weight: 900; line-height: 1.2; margin-bottom: 4px; }
+    .aviso-cuotas p { font-size: 16px; line-height: 1.5; }
+    .aviso-cuotas a { flex-shrink: 0; background: var(--azul); color: var(--blanco); font-size: 14px; font-weight: 800; padding: 15px 26px; border-radius: 4px; text-decoration: none; transition: background var(--t); }
+    .aviso-cuotas a:hover { background: var(--azul-dark); }
+    @media (max-width: 700px) { .aviso-cuotas .container { flex-direction: column; align-items: flex-start; } }
+
     /* ── ACADEMIA DE VERANO (bloque informativo) ── */
     #academia-verano { background: var(--gris); }
     .av-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: center; }
@@ -437,6 +446,7 @@
         <li><a href="nosotros.html#historia">Historia del Club</a></li>
         <li><a href="nosotros.html#directiva">Directiva</a></li>
         <li><a href="nosotros.html#instalaciones">Instalaciones</a></li>
+        <li><a href="cuotas-sociales-2027.html">Cuotas Sociales 2027</a></li>
         <li><a href="hazte-socio.html">Hazte Socio</a></li>
       </ul>
     </li>
@@ -464,8 +474,20 @@
 <!-- HERO — banners semanales: cada .hero-slide es un banner independiente (imagen + texto). Para cambiar el banner de la semana, edita el contenido dentro del slide correspondiente. -->
 <section id="hero">
   <div class="hero-slides">
+    <!-- BANNER CUOTAS SOCIALES 2027 — se retira solo el 1 de enero de 2027 -->
+    <div class="hero-slide active" data-cuotas style="background-image:url('assets/images/instalaciones/club-2.jpg'); background-position:center 30%;">
+      <div class="hero-content">
+        <div class="hero-eyebrow">Renovación 2027</div>
+        <h2 class="hero-title">Cuotas<br/>Sociales 2027</h2>
+        <p class="hero-sub" style="margin-top:18px;color:#fff"><span data-pronto-pago>5% de descuento por pronto pago hasta el 15 de diciembre. </span>Plazo máximo de renovación: 31 de diciembre de 2026.</p>
+        <div class="hero-actions">
+          <a href="cuotas-sociales-2027.html" class="btn-primary">Ver valores 2027</a>
+          <a href="cuotas-sociales-2027.html#pago" class="btn-outline">Cómo pagar</a>
+        </div>
+      </div>
+    </div>
     <!-- BANNER 1 — Academia de Verano 2027 (inscripciones: socios desde el 28 de octubre, todo público desde el 2 de noviembre) -->
-    <div class="hero-slide hero-slide-flat av-slide active">
+    <div class="hero-slide hero-slide-flat av-slide">
       <img class="av-slide-img" src="assets/images/academia-verano/academia-verano-portada.jpg" alt="" aria-hidden="true" />
       <div class="hero-content">
         <div class="av-slide-inner">
@@ -529,8 +551,32 @@
     <button class="hero-dot" data-index="1"></button>
     <button class="hero-dot" data-index="2"></button>
     <button class="hero-dot" data-index="3"></button>
+    <button class="hero-dot" data-index="4"></button>
   </div>
 </section>
+
+<!-- AVISO CUOTAS SOCIALES 2027 — se retira solo el 1 de enero de 2027 -->
+<aside class="aviso-cuotas" data-cuotas aria-label="Renovación de cuotas sociales">
+  <div class="container">
+    <div>
+      <h2>Socios: renueven su cuota social 2027</h2>
+      <p><strong data-pronto-pago>5% de descuento hasta el 15 de diciembre. </strong>El plazo máximo es el 31 de diciembre de 2026.</p>
+    </div>
+    <a href="cuotas-sociales-2027.html">Valores y formas de pago</a>
+  </div>
+</aside>
+<script>
+  // Vencimientos en hora de Chile: pronto pago (15 dic) y plazo de renovación (31 dic)
+  (function () {
+    const quitar = sel => document.querySelectorAll(sel).forEach(el => el.remove());
+    if (Date.now() >= Date.parse('2026-12-16T00:00:00-03:00')) quitar('[data-pronto-pago]');
+    if (Date.now() >= Date.parse('2027-01-01T00:00:00-03:00')) {
+      quitar('[data-cuotas]');
+      document.querySelector('.hero-dot:last-child').remove();
+      document.querySelector('.hero-slide').classList.add('active');
+    }
+  })();
+</script>
 
 <!-- STATS -->
 <div class="stats-bar">
