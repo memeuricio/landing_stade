@@ -1,5 +1,31 @@
 const NOTICIAS_DATA = [
   {
+    id: 16,
+    titulo: "Formar tenistas, formar personas",
+    fecha: "2026-12-16",
+    categoria: "Tenis",
+    resumen: "Javier Easton, Head Coach de la Escuela de Tenis Stade Français by Fernando González y Academia Alto Tenis, explica cómo se acompañará a cada alumno, desde sus primeros objetivos hasta su proyección universitaria o profesional.",
+    imagen: "assets/images/noticias/javier-easton-head-coach-portada.jpg",
+    contenidoHtml: `
+<img class="boletin-img" style="object-position:center 25%" src="assets/images/noticias/javier-easton-head-coach.jpg" alt="Javier Easton, Head Coach de la Escuela de Tenis, en una cancha de arcilla del Stade Français" />
+<p>Javier Easton, Head Coach de la Escuela de Tenis Stade Français by Fernando González y Academia Alto Tenis, explica cómo se acompañará a cada alumno, desde sus primeros objetivos hasta su proyección universitaria o profesional.</p>
+
+<h3>¿Cómo se realizará el seguimiento y la evaluación de los alumnos para identificar talentos y potenciar sus capacidades técnicas, físicas y mentales?</h3>
+<p>Como Head Coach, y sobre la base de mi experiencia nacional e internacional en la dirección de programas de formación y alto rendimiento, lideraré una metodología de trabajo que nos permita hacer un seguimiento personalizado de cada jugador y evaluar su evolución técnica, táctica, física y mental.</p>
+<p>Junto a nuestro staff de entrenadores, del que forma parte Benjamín Torres con su experiencia en el circuito profesional, identificaremos las fortalezas y áreas de mejora de cada alumno. A partir de ahí estableceremos objetivos individuales y una planificación acorde con su nivel, su etapa de desarrollo y sus aspiraciones deportivas.</p>
+<p>Para los jugadores competitivos, esta metodología incluirá una planificación de entrenamientos y un calendario específico de torneos, que nos permitirá evaluar su evolución y hacer los ajustes necesarios durante su proceso de formación.</p>
+<p>Uno de nuestros pilares fundamentales será desarrollar una cultura de deportista basada en el respeto, la integridad, la responsabilidad, la disciplina y el compromiso. Nuestra labor no es solamente formar buenos tenistas, sino también buenas personas.</p>
+
+<h3>¿Qué oportunidades tendrán los jugadores más avanzados para competir en torneos, acceder a entrenamientos especializados y proyectar su carrera deportiva?</h3>
+<p>Mi experiencia en la dirección de programas de alto rendimiento en Estados Unidos y Chile, y en la formación de jugadores de distintos niveles competitivos, me permite establecer diferentes caminos de desarrollo y proyección deportiva.</p>
+<p>Ofreceremos entrenamientos especializados, una preparación progresivamente más exigente y acompañamiento en los circuitos nacionales e internacionales, complementando nuestra metodología con la experiencia competitiva de nuestro staff, como la de Benjamín Torres en el circuito profesional.</p>
+<p>Un aspecto fundamental será la calendarización individualizada y estratégica de torneos, considerando el nivel competitivo, la etapa de desarrollo y los objetivos a corto, mediano y largo plazo de cada jugador. Esto nos permitirá integrar adecuadamente los períodos de entrenamiento, competencia, evaluación y recuperación.</p>
+<p>Nuestro objetivo es entregarles las herramientas para alcanzar su máximo potencial y, según sus capacidades y aspiraciones, proyectarse hacia el tenis universitario estadounidense o el circuito profesional.</p>
+<blockquote>Todo esto, dentro de una estructura de trabajo profesional donde la excelencia deportiva, el respeto, la integridad y los valores sean parte fundamental del proceso. Porque el éxito deportivo no se mide únicamente por los resultados, sino también por la calidad de persona y de deportista que estamos formando.</blockquote>
+<p><strong>Javier Easton</strong><br/>Head Coach, Escuela de Tenis Stade Français by Fernando González y Academia Alto Tenis</p>
+    `
+  },
+  {
     id: 15,
     titulo: "Boletín Noviembre 2026",
     fecha: "2026-11-30",
